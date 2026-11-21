@@ -1,0 +1,1 @@
+AuricOS is an educational project and has not been independently audited. Built by [Stlwtrs](https://github.com/Stlwtrs) with assistance from Claude. Found a security issue? Please report it privately; see [SECURITY.md](https://github.com/Stlwtrs/AuricOS/blob/main/SECURITY.md).
