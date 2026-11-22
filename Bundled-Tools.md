@@ -63,11 +63,12 @@ For CTFs, labs and authorized testing only. Tools marked *optional* come from th
 | Passwords | John the Ripper, Hashcat, Hydra *(optional)* |
 | Web | Gobuster *(optional)* |
 | Exploit development | GDB, pwntools *(optional)* |
+| File shares | smbclient *(optional)* |
 
 If you skipped them or installed offline, add them later:
 
 ```bash
-sudo pacman -Syu metasploit wireshark-qt hashcat john hydra sqlmap gobuster impacket python-pwntools
+sudo pacman -Syu metasploit wireshark-qt hashcat john hydra sqlmap gobuster impacket python-pwntools gdb smbclient torbrowser-launcher
 ```
 
 ## Privacy
@@ -75,5 +76,5 @@ sudo pacman -Syu metasploit wireshark-qt hashcat john hydra sqlmap gobuster impa
 | Browser | Notes |
 |---|---|
 | **Mullvad Browser** | Tor Browser's anti-fingerprinting without the Tor network; pair it with a VPN |
-| **Tor Browser** | Routes traffic through Tor (installed through `torbrowser-launcher`) |
+| **Tor Browser** | Routes traffic through Tor. *Optional:* chosen on the installer's Software page; the launcher downloads and verifies Tor Browser the first time you open it |
 | **LibreWolf** | Privacy-focused Firefox fork for everyday browsing |
