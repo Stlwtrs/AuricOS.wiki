@@ -38,7 +38,7 @@ Welcome to the AuricOS wiki. The [README](https://github.com/Stlwtrs/AuricOS) gi
 | **Security** | Default-deny firewall, AppArmor, auditd, AIDE, 25 kernel and network controls, locked root account |
 | **Measured with** | Lynis: hardening index raised from 64 to 78 |
 | **Bundled tools** | CopyFix, hextcp, USBSnitch, Lynis, arch-audit and Nmap, plus optional Metasploit, Wireshark and more |
-| **Browsers** | Mullvad Browser, Tor Browser, LibreWolf |
+| **Browsers** | Mullvad Browser, LibreWolf, and optionally Tor Browser |
 
 ## The Name
 
