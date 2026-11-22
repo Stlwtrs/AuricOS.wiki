@@ -54,15 +54,21 @@ The `usb-snitch` service runs from first boot. Without USBGuard it alerts only; 
 
 ## Offensive and Analysis Tools
 
-For CTFs, labs and authorized testing only:
+For CTFs, labs and authorized testing only. Tools marked *optional* come from the installer's **Optional software** page (selected by default) and are downloaded during installation; the rest are always installed.
 
 | Category | Tools |
 |---|---|
-| Recon and network | Nmap, Wireshark, tcpdump |
-| Exploitation | Metasploit Framework, sqlmap, Impacket |
-| Passwords | John the Ripper, Hashcat, Hydra |
-| Web | Gobuster |
-| Exploit development | GDB, pwntools |
+| Recon and network | Nmap, tcpdump, Wireshark *(optional)* |
+| Exploitation | Metasploit Framework, sqlmap, Impacket *(optional)* |
+| Passwords | John the Ripper, Hashcat, Hydra *(optional)* |
+| Web | Gobuster *(optional)* |
+| Exploit development | GDB, pwntools *(optional)* |
+
+If you skipped them or installed offline, add them later:
+
+```bash
+sudo pacman -Syu metasploit wireshark-qt hashcat john hydra sqlmap gobuster impacket python-pwntools
+```
 
 ## Privacy
 
