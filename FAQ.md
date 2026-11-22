@@ -26,7 +26,7 @@ AuricOS is built by and for people learning security, which includes practicing 
 
 **I skipped the optional tools, or installed offline. How do I add them later?**
 ```bash
-sudo pacman -Syu metasploit wireshark-qt hashcat john hydra sqlmap gobuster impacket python-pwntools
+sudo pacman -Syu metasploit wireshark-qt hashcat john hydra sqlmap gobuster impacket python-pwntools gdb smbclient torbrowser-launcher
 ```
 
 **Does USBSnitch block malicious USB devices?**
