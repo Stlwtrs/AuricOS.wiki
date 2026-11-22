@@ -35,9 +35,11 @@ Each setting is explained in the [Hardening Reference](Hardening-Reference).
 | 1 | Firewall, AppArmor, auditd, kernel and network sysctl, core dumps off | **72** |
 | 2 | Login banner, umask, password hashing and quality, protocol blacklist, compiler restriction, sysstat | **75** |
 | 3 | auditd ruleset, AIDE, ufw sysctl fix, SSH config permissions | **78** |
-| 4 | `algif_aead` blocked (Copy Fail defense in depth), bundled CopyFix and USBSnitch | in testing |
+| 4 | `algif_aead` blocked (Copy Fail defense in depth), bundled CopyFix, USBSnitch and hextcp, AIDE database exclusion | **78** |
 
-Full reports are in the repository's [`docs/`](https://github.com/Stlwtrs/AuricOS/tree/main/docs) folder.
+Round 4 didn't change the score because Lynis has no tests for these controls; they're verified with their own checks instead.
+
+What each round changed and how it was verified is recorded in the repository's [`docs/hardening/`](https://github.com/Stlwtrs/AuricOS/tree/main/docs/hardening) folder.
 
 ## Why Not 100?
 
