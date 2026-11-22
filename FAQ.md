@@ -21,8 +21,13 @@ A locked root account can't have its password guessed or stolen. You administer 
 **Why isn't SSH enabled?**
 Every listening service is attack surface. Enable SSH only if you need it, and add a firewall rule for it.
 
-**Why are offensive tools like Metasploit included?**
-AuricOS is built by and for people learning security, which includes practicing in CTFs and labs. Use these tools only on systems you own or have permission to test.
+**Why are offensive tools like Metasploit offered?**
+AuricOS is built by and for people learning security, which includes practicing in CTFs and labs. They're optional: the installer's *Optional software* page selects them by default, and you can untick them. Use these tools only on systems you own or have permission to test.
+
+**I skipped the optional tools, or installed offline. How do I add them later?**
+```bash
+sudo pacman -Syu metasploit wireshark-qt hashcat john hydra sqlmap gobuster impacket python-pwntools
+```
 
 **Does USBSnitch block malicious USB devices?**
 No. It detects and alerts. Blocking is the job of USBGuard, which USBSnitch is designed to work alongside.
