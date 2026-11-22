@@ -1,13 +1,16 @@
 # FAQ
 
 **Is AuricOS ready for daily use?**
-It's a v1.0 beta. The installer and hardened system work and are tested in virtual machines, but physical-hardware and UEFI testing are still in progress. Try it in a VM first.
+It's a v1.0 beta. The installer and hardened system work and are tested in virtual machines on both BIOS and UEFI, but physical-hardware testing is still in progress. Try it in a VM first.
 
 **Is AuricOS more secure than Qubes OS or Tails?**
 No, and it doesn't claim to be. Those projects are built for high-risk users and have years of expert review. AuricOS is a hardened everyday desktop: it closes common holes by default and documents every decision. See the threat model on [Security Hardening](Security-Hardening).
 
 **Why Arch with a CachyOS kernel?**
 Arch provides current packages and a simple, well-documented base. CachyOS's BORE scheduler kernel keeps the desktop responsive under load. Repository priority is set so only the kernel comes from CachyOS; everything else comes from Arch.
+
+**Does AuricOS work with Secure Boot?**
+Not yet. The bootloader and kernel aren't signed, so Secure Boot must be turned off. UEFI itself is supported and tested.
 
 **Why XFCE?**
 It's lightweight, stable and fully customizable. More desktop environments are planned.
