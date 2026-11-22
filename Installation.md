@@ -78,6 +78,7 @@ Launch **Install AuricOS** from the top panel to start the installer.
 | **Welcome** | Choose your language |
 | **Location** | Choose your region and time zone |
 | **Keyboard** | Choose your layout. Pick plain *English (US)* unless you need another; "international" layouts make `'` and `"` dead keys |
+| **Software** | Optional penetration-testing tools, selected by default. They're downloaded during installation, so they need an internet connection; offline, they're skipped and the install still completes |
 | **Partitions** | *Erase disk* is simplest. On UEFI systems it also creates a small FAT32 boot partition at `/boot/efi`. Advanced users can partition manually |
 | **Users** | Your name, username, hostname (default `auricos`) and password. Passwords must be at least 8 characters |
 | **Summary** | Review everything, then click **Install** |
