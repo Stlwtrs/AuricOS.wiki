@@ -10,6 +10,12 @@ Use KVM acceleration and the virtio display: `-enable-kvm -cpu host -vga virtio`
 **Typing `'` or `"` does nothing, or produces accented letters.**
 An "international" keyboard layout is selected, where those keys are dead keys for accents. Type the key followed by Space to get the character, or switch to plain English (US): `sudo localectl set-x11-keymap us`.
 
+**The USB drive won't boot, or the computer says the image is not signed.**
+Secure Boot is probably on. Turn it off in your firmware settings; AuricOS doesn't support Secure Boot yet.
+
+**After installing on a UEFI computer, it boots to a firmware screen instead of AuricOS.**
+Some firmware loses or ignores boot entries. AuricOS installs a fallback copy of its bootloader, so choosing the drive itself (not an "AuricOS" entry) from the firmware's boot menu should work. If it doesn't, please [open an issue](https://github.com/Stlwtrs/AuricOS/issues) with your computer's model.
+
 **The installer won't accept my password.**
 Passwords must be at least 8 characters. Empty passwords are rejected on purpose.
 
